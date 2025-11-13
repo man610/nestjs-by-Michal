@@ -1,0 +1,37 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+input CreateUserInput {
+  age: Float!
+  userName: String!
+}
+
+input DeleteUserInput {
+  userId: String!
+}
+
+type Mutation {
+  createUser(createUserInputs: CreateUserInput!): User!
+  deleteUser(deleteUserInput: DeleteUserInput!): User!
+  updateUser(updateUserInput: UpdateUserInput!): User!
+}
+
+type Query {
+  user(userId: String!): User
+  users(userIds: [String!]!): [User]!
+}
+
+input UpdateUserInput {
+  age: Float
+  isSubscribed: Boolean
+  userId: String!
+  userName: String
+}
+
+type User {
+  age: Int!
+  isSubscribed: Boolean
+  userId: String!
+  userName: String!
+}
