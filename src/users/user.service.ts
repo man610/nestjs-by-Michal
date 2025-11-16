@@ -9,7 +9,12 @@ import { DeleteUserInput } from './dto/inputs/delet-user.input';
 
 @Injectable()
 export class UserService {
-  private users: User[] = [];
+  private users: User[] = [{
+    userId:'1',
+    age:21,
+    password:"Dev@123",
+    userName:"man"
+  }];
 
   public createUser(createUser: CreateUserInput): User {
     const newUser: User = {
@@ -31,6 +36,10 @@ export class UserService {
 
   public getUser(getUser: GetUserArgs): User | undefined {
     return this.users.find((user) => user.userId === getUser.userId);
+  }
+
+  public getUserByName(userName: string): User | undefined {
+    return this.users.find((user) => user.userName === userName);
   }
 
   public getAllUsers(getUsers: GetUsersArgs): User[] {

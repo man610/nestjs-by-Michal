@@ -4,6 +4,7 @@
 
 input CreateUserInput {
   age: Float!
+  password: String!
   userName: String!
 }
 
@@ -32,6 +33,7 @@ input UpdateUserInput {
 type User {
   age: Int!
   isSubscribed: Boolean
+  password: String!
   userId: String!
   userName: String!
 }

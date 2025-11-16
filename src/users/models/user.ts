@@ -6,6 +6,8 @@ export class User {
   userId: string;
   @Field()
   userName: string;
+  @Field()
+  password: string;
   @Field(() => Int)
   age: number;
   @Field(() => Boolean, { nullable: true })
