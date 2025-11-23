@@ -44,6 +44,7 @@ export class AppService {
 
   getCart() {
     const item: Item = {
+      id: 'item1',
       name: 'man',
       price: 22,
       stock: 22,
@@ -52,8 +53,10 @@ export class AppService {
     const cartItem = new CartItem();
     cartItem.item = item;
     cartItem.quantity = 22;
+    cartItem.id = 'cartitem1';
 
     const cartItemDto = this.mapper.map(cartItem, CartItem, CartItemDto);
+    return cartItemDto;
     return this.mapper.map(cartItemDto, CartItemDto, CartTotal);
   }
 }

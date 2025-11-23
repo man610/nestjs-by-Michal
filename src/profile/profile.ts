@@ -44,6 +44,7 @@ export class MapperProfile extends AutomapperProfile {
         CartItem,
         CartItemDto,
         forSelf(Item, (s) => s.item),
+        namingConventions(new CamelCaseNamingConvention()),
       );
       createMap(
         mapper,
